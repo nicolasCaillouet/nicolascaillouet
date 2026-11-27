@@ -1,4 +1,4 @@
-##Hi, I'm Nicolas 👋
+## Hi, I'm Nicolas 👋
 
 Senior Fullstack Engineer (React, TypeScript, Node.js) based in Saint-Malo, France. I've been building SaaS products since 2017: as a co-founder, at CEGID, and at Stellia, where I led the development of an AI-powered education platform.
 
